@@ -1,7 +1,7 @@
 # Manual
 https://docs.streamlit.io/
 
-## 创建多页app
+# 创建多页app
 Home.py # This is the file you run with "streamlit run"\
 └─── pages/\
   └─── About.py # This is a page\
